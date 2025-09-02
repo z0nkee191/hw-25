@@ -1,0 +1,23 @@
+.square {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+}
+.red {
+  background: #ff7f7f;
+  top: 50px;
+  left: 50px;
+  z-index: 1;
+}
+.blue {
+  background: #7f7fff;
+  top: 100px;
+  left: 100px;
+  z-index: 3;
+}
+.green {
+  background: #4ef5a1;
+  top: 150px;
+  left: 150px;
+  z-index: 1;
+}
